@@ -20,6 +20,9 @@
     "canonical_commit_must_exist": true,
     "production_and_canonical_commits_are_immutable_anchors": true,
     "canonical_history_must_not_be_rewritten": true,
-    "working_head_must_not_be_silently_treated_as_production_truth": true
+    "working_head_must_not_be_silently_treated_as_production_truth": true,
+    "production_anchor_must_be_ancestor_of_canonical_anchor": true,
+    "canonical_anchor_must_be_ancestor_of_working_head": true,
+    "repository_origin_must_match_contract": true
   }
 }
